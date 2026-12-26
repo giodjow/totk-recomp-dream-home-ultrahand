@@ -1,5 +1,7 @@
 # TotK Recomp: Bigger Dream Home (32 rooms) + Ultrahand 128
 
+![Expanded Dream Home in Tarrey Town](docs/screenshot.png)
+
 Unofficial add-on patch for [TotK PC Recomp](https://github.com/valentderah/totk-pc-recomp) **0.5.4**.
 
 | Feature | Original | Patched |
