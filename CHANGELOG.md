@@ -1,8 +1,6 @@
 # Changelog
 
-## v2
-- Dream Home limit lowered from 128 to 32 rooms (fix from the fork's 1.9.3).
-- Raised the per-frame Vector3 array write queue used when finishing a house.
-
-## v1
-- First port: 128 rooms (crashed with large houses), then Ultrahand 128.
+## v1.0
+- First public release for TotK PC Recomp 0.5.4.
+- Dream Home: 32 rooms. Ultrahand: 128 connected parts.
+- A pre-release build with 128 rooms was dropped because large houses crashed the game.
